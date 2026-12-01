@@ -40,6 +40,21 @@ import cv2
 import numpy as np
 import yaml
 
+
+def _put_pip_scripts_on_path():
+    """pip installs the deno command next to Python; make sure yt-dlp can find it."""
+    import sysconfig
+    dirs = [sysconfig.get_path("scripts")]
+    try:
+        dirs.append(sysconfig.get_path("scripts", f"{os.name}_user"))
+    except KeyError:
+        pass
+    dirs = [d for d in dirs if d and os.path.isdir(d)]
+    os.environ["PATH"] = os.pathsep.join(dirs + [os.environ.get("PATH", "")])
+
+
+_put_pip_scripts_on_path()
+
 BASE_DIR = Path(__file__).resolve().parent
 WIDTH, HEIGHT = 1280, 720
 FRAME_BYTES = WIDTH * HEIGHT * 3

@@ -6,7 +6,7 @@ run = "cd stream-dashboard && pip install -q -U -r requirements-replit.txt && py
 
 [nix]
 channel = "stable-24_05"
-packages = ["ffmpeg", "deno"]   # deno: JavaScript runtime yt-dlp needs for YouTube
+packages = ["ffmpeg"]   # deno comes from pip (requirements), Nix's is too old
 
 [[ports]]
 localPort = 8800

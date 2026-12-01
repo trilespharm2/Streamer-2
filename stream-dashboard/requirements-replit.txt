@@ -5,3 +5,4 @@ numpy>=1.24
 PyYAML>=6.0
 yt-dlp[default]>=2025.11.12   # [default] adds yt-dlp-ejs, needed for YouTube (with deno)
 psutil>=5.9
+deno>=2.3   # JavaScript runtime yt-dlp needs for YouTube

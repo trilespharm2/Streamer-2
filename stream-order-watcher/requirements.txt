@@ -4,3 +4,4 @@ numpy>=1.24
 requests>=2.31
 PyYAML>=6.0
 yt-dlp[default]>=2025.11.12   # [default] adds yt-dlp-ejs, needed for YouTube (with deno)
+deno>=2.3   # JavaScript runtime yt-dlp needs for YouTube

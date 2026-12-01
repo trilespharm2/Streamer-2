@@ -50,6 +50,6 @@ Set `whisper_model: "tiny.en"` in `dashboard.yaml`, or add `captions: false` und
 5. To keep it running when you close Replit, use a **Reserved VM** deployment (paid).
 
 ## YouTube needs Deno
-yt-dlp now needs a JavaScript runtime to read YouTube streams; without it you get
-"No video formats found". On Windows: `winget install DenoLand.Deno`, restart the terminal, then
-`py -m pip install -U -r requirements.txt`. (Replit installs it automatically via `.replit`.)
+yt-dlp needs a JavaScript runtime (Deno 2.3+) to read YouTube streams; without it you get
+"No video formats found". It's installed by `pip install -U -r requirements.txt`, so just
+rerun that after updating.
