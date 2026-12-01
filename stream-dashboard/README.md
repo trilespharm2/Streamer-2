@@ -48,3 +48,8 @@ Set `whisper_model: "tiny.en"` in `dashboard.yaml`, or add `captions: false` und
 4. If streams show "Sign in to confirm you're not a bot", YouTube is blocking Replit's servers:
    run the dashboard on your PC instead.
 5. To keep it running when you close Replit, use a **Reserved VM** deployment (paid).
+
+## YouTube needs Deno
+yt-dlp now needs a JavaScript runtime to read YouTube streams; without it you get
+"No video formats found". On Windows: `winget install DenoLand.Deno`, restart the terminal, then
+`py -m pip install -U -r requirements.txt`. (Replit installs it automatically via `.replit`.)
